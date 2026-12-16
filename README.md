@@ -12,7 +12,7 @@ I design circuit boards for uOttawa Supermileage, the team that builds a fuel-ef
 
 | Board | What it does | Status |
 | --- | --- | --- |
-| **[Hall + Accelerometer Sensor Board](https://github.com/RayannSagnon/hall-accelerometer-sensor-board)** | Reads a Hall wheel-speed sensor and an I2C accelerometer, and sends both to the car's Linux computer over USB through an MCP2221A. Two layers, 100 × 100 mm, reviewed by the club's electrical lead. | Layout complete, 0 DRC violations, not fabricated yet |
+| **[Hall + Accelerometer Sensor Board (TLM-BLADE-01)](https://github.com/RayannSagnon/hall-accelerometer-sensor-board)** | Reads a Hall wheel-speed sensor and an I2C accelerometer, and sends both to the car's Linux computer over USB through an MCP2221A. Team project: I designed the first version, the club's electrical lead made the second one. | Second version complete, 0 DRC violations, not tested yet |
 | **[Automotive Dashboard PCB](https://github.com/RayannSagnon/automotive-dashboard-pcb)** | My first PCB: an LED tachometer, turn signals and automatic headlights, powered over USB-C. | Manufacturing files ready, not fabricated yet |
 
 Each repository has the Altium files, the schematic as a PDF, the design rule check and a README on the design choices.
